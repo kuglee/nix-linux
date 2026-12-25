@@ -1,0 +1,12 @@
+<application>
+  <component name="LafManager" autodetect="true">
+    <laf themeId="ae7a917c-04b2-4468-bab7-6ddd4c43f879" />
+    <preferred-light-laf themeId="cb4a23e8-3c5f-4688-9a68-a5fb164d6a90" />
+    <preferred-dark-laf themeId="ae7a917c-04b2-4468-bab7-6ddd4c43f879" />
+    <preferred-dark-editor-scheme editorSchemeId="Xcode Dark" />
+    <preferred-light-editor-scheme editorSchemeId="Xcode Light" />
+    <lafs-to-previous-schemes>
+      <laf-to-scheme laf="Islands Dark" scheme="_@user_Xcode Light" />
+    </lafs-to-previous-schemes>
+  </component>
+</application>
